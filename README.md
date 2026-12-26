@@ -187,7 +187,14 @@ Docker · Git · GitHub
 
 <a href="https://github.com/brookme1"><img alt="GitHub brookme1" src="https://img.shields.io/badge/GitHub-brookme1-071422?style=for-the-badge&logo=github&logoColor=C6A15B" /></a>
 <a href="https://www.linkedin.com/in/biruk-zewude-75a670208"><img alt="LinkedIn Biruk Zewude" src="https://img.shields.io/badge/LinkedIn-Biruk%20Zewude-0F766E?style=for-the-badge&logo=linkedin&logoColor=F6F1E4" /></a>
-<a href="mailto:your-email@example.com"><img alt="Email placeholder — replace your-email@example.com" src="https://img.shields.io/badge/Email-your--email%40example.com-C6A15B?style=for-the-badge&logo=gmail&logoColor=071422" /></a>
+<a href="https://biruk-portfolio-site-nine.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-biruk--portfolio-C6A15B?style=for-the-badge&logo=vercel&logoColor=071422" /></a>
+<a href="mailto:your-email@example.com"><img alt="Email placeholder — replace your-email@example.com" src="https://img.shields.io/badge/Email-your--email%40example.com-071422?style=for-the-badge&logo=gmail&logoColor=C6A15B" /></a>
+<br /><br />
+<a href="tel:+251902197677"><img alt="Phone +251 90 219 7677" src="https://img.shields.io/badge/Phone-+251%2090%20219%207677-0F766E?style=for-the-badge" /></a>
+<a href="tel:+251914430314"><img alt="Phone +251 91 443 0314" src="https://img.shields.io/badge/Phone-+251%2091%20443%200314-0F766E?style=for-the-badge" /></a>
+<br /><br />
+<a href="https://wa.me/251902197677"><img alt="WhatsApp +251 90 219 7677" src="https://img.shields.io/badge/WhatsApp-+251%2090%20219%207677-071422?style=for-the-badge&logo=whatsapp&logoColor=25D366" /></a>
+<a href="https://wa.me/251914430314"><img alt="WhatsApp +251 91 443 0314" src="https://img.shields.io/badge/WhatsApp-+251%2091%20443%200314-071422?style=for-the-badge&logo=whatsapp&logoColor=25D366" /></a>
 
 </div>
 
