@@ -13,7 +13,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2800&pause=800&color=C6A15B&center=true&vCenter=true&width=620&height=44&lines=Computer+Science%2C+with+distinction;Database+administration;ICT+intern%2C+public+library;Building+GoldMind+AI" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2800&pause=800&color=C6A15B&center=true&vCenter=true&width=620&height=44&lines=Computer+Science%2C+with+distinction;Database+administration;Software+Development;ICT+intern%2C+public+library;Building+GoldMind+AI" />
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2800&pause=800&color=0F766E&center=true&vCenter=true&width=620&height=44&lines=Computer+Science%2C+with+distinction;Database+administration;ICT+intern%2C+public+library;Building+GoldMind+AI" />
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2800&pause=800&color=C6A15B&center=true&vCenter=true&width=620&height=44&lines=Computer+Science%2C+with+distinction;Database+administration;ICT+intern%2C+public+library;Building+GoldMind+AI" width="100%" alt="Computer Science, with distinction. Database administration. ICT intern. Building GoldMind AI." />
 </picture>
